@@ -1,47 +1,56 @@
-# Heart Center Neonatal Sedation Guideline — Working Wiki
+# CICU Neonatal Sedation Guideline — Project Wiki
 
-This wiki is the working space for the group maintaining the [Heart Center Neonatal Sedation Guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/). The published guideline is the single source of truth for clinical care. **This wiki is not.** Use it for meeting notes, proposed changes, evidence discussion, training material, and bedside questions that haven't yet been resolved into the guideline.
+This wiki tracks the ongoing work behind the [CICU Neonatal Sedation Guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/). The published guideline is the authoritative clinical reference. **This wiki is not for bedside use.** Use it to follow what the project group is discussing, deciding, and planning.
 
-> ⚠️ **Clinical use:** Always follow the [published guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/). Wiki content is *under discussion* and not for bedside decision-making.
+> ⚠️ **Clinical use:** Always follow the [published guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/). Wiki content is *under discussion* and may not reflect current practice.
+
+---
+
+## 💬 We want your feedback
+
+Two role-specific feedback forms — please use the one that matches your role. Both are anonymous and take just a couple of minutes.
+
+### 👉 [Nursing Feedback Form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUQ0pUNVRYUzk0SFAyVUJFVkdEVU5SRElGUi4u)
+For CICU nursing staff. Practical experience using the guideline at bedside, escalation steps, calculations, anything that's hard or unclear.
+
+### 👉 [Provider Feedback Form (APPs, Fellows, Attendings)](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUNlYwN0lTN0lUNE43RlZGMlM3T1I3NFI4NS4u)
+For APPs, fellows, and attendings. Clinical decision-making, escalation logic, dosing, weaning protocols.
+
+---
+
+## 🆕 What's new
+
+Most recent project updates. For minor edits and the full release history, see the [Changelog](Changelog).
+
+| Date | Update | Page |
+|---|---|---|
+| YYYY-MM-DD | _Project wiki launched. Initial structure and meeting notes posted._ | [Home](Home) |
+
+---
 
 ## Current guideline version
 
-**v1.0** — see live site for full content and the [Changelog](Changelog) for what's changed across versions.
-
-## How we work — the 60-second version
-
-1. **Anyone in the group can edit any wiki page directly.** No PR, no review.
-2. **The published guideline is read-only here.** Changes to the guideline itself go through the [Proposed Changes](Proposed-Changes) workflow → editorial review → version bump on the live site.
-3. **Every meeting gets a notes page** under [Meeting Notes](Meeting-Notes), created from the [template](Meeting-Note-Template).
-4. **Decisions get logged** in the [Decision Log](Decision-Log). One line per decision, append-only.
-5. **Open questions** that come up at bedside go on the [Open Questions](Open-Questions) page so we don't lose them.
-6. **Sign your edits** — type your name + date when you add or change content. The wiki tracks edits, but signing makes it readable.
-
-Full workflow detail: [Collaboration Workflow](Collaboration-Workflow).
+**v1.0** — see [live site](https://rohinmoza.github.io/neonatal-sedation-guideline/) for full content.
 
 ## Sections
 
-- **[Meeting Notes](Meeting-Notes)** — index of all meetings, newest first
-- **[Proposed Changes](Proposed-Changes)** — staged edits to the guideline, with rationale and evidence
-- **[Evidence Library](Evidence-Library)** — annotated references, organized by topic
-- **[Decision Log](Decision-Log)** — append-only record of group decisions
-- **[Open Questions](Open-Questions)** — bedside questions awaiting resolution
-- **[FAQ / Clinical Pearls](FAQ-Clinical-Pearls)** — clarifications that don't rise to a guideline change
-- **[Training Materials](Training-Materials)** — onboarding, case-based teaching, slide decks
-- **[Feedback](Feedback)** — bedside feedback, near-misses, "this didn't work for my patient"
-- **[Changelog](Changelog)** — what changed between guideline versions and why
-- **[Collaboration Workflow](Collaboration-Workflow)** — full governance and editing conventions
+- **[Meeting Notes](Meeting-Notes)** — what we've discussed, dated chronologically
+- **[Decision Log](Decision-Log)** — record of group decisions and the reasoning behind them
+- **[Evidence Library](Evidence-Library)** — references that informed the guideline
+- **[FAQ / Clinical Pearls](FAQ-Clinical-Pearls)** — bedside clarifications that don't change the guideline itself
+- **[Training Materials](Training-Materials)** — onboarding and case-based teaching
+- **[Changelog](Changelog)** — full version history of the live guideline
 
-## Templates
+## Guideline pathways (read-only — see live site)
 
-- [Meeting Note Template](Meeting-Note-Template)
-- [Proposed Change Template](Proposed-Change-Template)
-- [Evidence Entry Template](Evidence-Entry-Template)
-- [Feedback Entry Template](Feedback-Entry-Template)
+- [Pre-Surgery / Non-Surgical Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/)
+- [Post-Surgery Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/)
+- [IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/)
+- [Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/)
 
-## Guideline pathways (read-only — see live site for current versions)
+## About this wiki
 
-- [Pre-Surgery / Non-Surgical Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#presurgery)
-- [Post-Surgery Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#postsurgery)
-- [IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)
-- [Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)
+- **Primary editor:** Rohin Moza
+- **Backup editor(s):** _TBD — fill in before launch_
+- **Updates:** Posted to the "What's new" feed when significant. Major decisions also logged in [Decision Log](Decision-Log).
+- **Bedside questions and feedback:** Use the [Nursing](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUQ0pUNVRYUzk0SFAyVUJFVkdEVU5SRElGUi4u) or [Provider](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUNlYwN0lTN0lUNE43RlZGMlM3T1I3NFI4NS4u) feedback forms above.
