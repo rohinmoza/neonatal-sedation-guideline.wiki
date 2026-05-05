@@ -43,14 +43,13 @@ Most recent project updates. For minor edits and the full release history, see t
 
 ## Guideline pathways (read-only — see live site)
 
-- [Pre-Surgery / Non-Surgical Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/)
-- [Post-Surgery Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/)
-- [IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/)
-- [Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/)
+- [Pre-Surgery / Non-Surgical Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#pre)
+- [Post-Surgery Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#post)
+- [IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)
+- [Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)
 
 ## About this wiki
 
 - **Primary editor:** Rohin Moza
-- **Backup editor(s):** _TBD — fill in before launch_
 - **Updates:** Posted to the "What's new" feed when significant. Major decisions also logged in [Decision Log](Decision-Log).
 - **Bedside questions and feedback:** Use the [Nursing](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUQ0pUNVRYUzk0SFAyVUJFVkdEVU5SRElGUi4u) or [Provider](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUNlYwN0lTN0lUNE43RlZGMlM3T1I3NFI4NS4u) feedback forms above.
