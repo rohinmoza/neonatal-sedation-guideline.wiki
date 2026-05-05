@@ -18,6 +18,23 @@ Annotated references that informed the guideline. Organized by topic. The point 
 
 ## Topics
 
+## Topics
+
+1. [Sedation Assessment](01-Sedation-Assessment)
+2. [Withdrawal Assessment](02-Withdrawal-Assessment)
+3. [Delirium Assessment and Management](03-Delirium-Assessment-and-Management)
+4. [Alpha 2 Agonists](04-Alpha-2-Agonists)
+5. [Opioids Selection and Dosing](05-Opioids-Selection-and-Dosing)
+6. [Opioid Withdrawal and Bridging](06-Opioid-Withdrawal-and-Bridging)
+7. [Midazolam and Benzodiazepines](07-Midazolam-and-Benzodiazepines)
+8. [Ketamine](08-Ketamine)
+9. [Acetaminophen](09-Acetaminophen)
+10. [Comfort Weaning Protocols](10-Comfort-Weaning-Protocols)
+11. [Drug Rotation Cycling](11-Drug-Rotation-Cycling)
+12. [Long Term Outcomes](12-Long-Term-Outcomes)
+13. [Background](13-Background)
+14. [Other Cross Cutting](14-Other-Cross-Cutting)
+
 | # | Topic | Papers |
 |---|---|---|
 | 01 | [Sedation assessment (SBS, COMFORT-B, N-PASS, rFLACC)](01-Sedation-Assessment) | 8 |
