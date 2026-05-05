@@ -1,21 +1,22 @@
-- [Home](Home)
+### CICU Neonatal
+**Sedation Project Wiki**
+
+[🏠 Home](Home)
+
+**💬 Feedback (please!)**
+- [👉 Nursing Form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUQ0pUNVRYUzk0SFAyVUJFVkdEVU5SRElGUi4u)
+- [👉 Provider Form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUNlYwN0lTN0lUNE43RlZGMlM3T1I3NFI4NS4u)
+
+**Project pages**
 - [Meeting Notes](Meeting-Notes)
 - [Decision Log](Decision-Log)
-- **[Evidence Library](Evidence-Library)**
-  - [01 Sedation Assessment](01-Sedation-Assessment)
-  - [02 Withdrawal Assessment](02-Withdrawal-Assessment)
-  - [03 Delirium Assessment and Management](03-Delirium-Assessment-and-Management)
-  - [04 Alpha 2 Agonists](04-Alpha-2-Agonists)
-  - [05 Opioids Selection and Dosing](05-Opioids-Selection-and-Dosing)
-  - [06 Opioid Withdrawal and Bridging](06-Opioid-Withdrawal-and-Bridging)
-  - [07 Midazolam and Benzodiazepines](07-Midazolam-and-Benzodiazepines)
-  - [08 Ketamine](08-Ketamine)
-  - [09 Acetaminophen](09-Acetaminophen)
-  - [10 Comfort Weaning Protocols](10-Comfort-Weaning-Protocols)
-  - [11 Drug Rotation Cycling](11-Drug-Rotation-Cycling)
-  - [12 Long Term Outcomes](12-Long-Term-Outcomes)
-  - [13 Background](13-Background)
-  - [14 Other Cross Cutting](14-Other-Cross-Cutting)
+- [Changelog](Changelog)
+
+**Reference**
+- [Evidence Library](Evidence-Library)
 - [FAQ / Clinical Pearls](FAQ-Clinical-Pearls)
 - [Training Materials](Training-Materials)
-- [Changelog](Changelog)
+
+---
+
+🔗 **[Live Guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/)**
