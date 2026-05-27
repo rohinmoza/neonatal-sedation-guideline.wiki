@@ -1,4 +1,4 @@
-# CICU Neonatal Sedation Guideline — Project Wiki
+# CICU Neonatal Sedation Guideline: Project Wiki
 
 This wiki tracks the ongoing work behind the [CICU Neonatal Sedation Guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/). The published guideline is the authoritative clinical reference. **This wiki is not for bedside use.** Use it to follow what the project group is discussing, deciding, and planning.
 
@@ -10,7 +10,7 @@ This wiki tracks the ongoing work behind the [CICU Neonatal Sedation Guideline](
 
 New to this? Here's what makes the guideline different, in 30 seconds.
 
-- **🩺 Nurse-driven by design.** The first escalation steps are RN-directed — the bedside nurse acts on scores immediately, before a provider is called. Faster response, clearer ownership.
+- **🩺 Nurse-driven by design.** The first escalation steps are RN-directed. The bedside nurse acts on scores immediately, before a provider is called. Faster response, clearer ownership.
 - **🎯 One standard approach, not ten.** A single predictable pathway, so the plan doesn't depend on who's on service.
 - **💊 Morphine-first.** Lowest opioid exposure in our data, and best studied in neonates.
 - **📋 Score-driven escalation.** Dose changes follow actual sedation/pain scores, not guesswork.
@@ -35,20 +35,20 @@ Nurses are at the heart of how this approach works. A few things make the bigges
 The [live guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) is tab-based. Three steps:
 
 **1. Pick your pathway (top tabs).**
-- **[Pre-Surgery / Non-Surgical](https://rohinmoza.github.io/neonatal-sedation-guideline/#pre)** — intubated neonates before cardiac surgery, plus non-surgical patients.
-- **[Post-Surgery](https://rohinmoza.github.io/neonatal-sedation-guideline/#post)** — intubated neonates after cardiac surgery.
-- **[IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)** — transitioning off the IV drips (dex → clonidine, IV → enteral opioid).
-- **[Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)** — the full dose/titration/range table, all in one place.
+- **[Pre-Surgery / Non-Surgical](https://rohinmoza.github.io/neonatal-sedation-guideline/#pre)**: intubated neonates before cardiac surgery, plus non-surgical patients.
+- **[Post-Surgery](https://rohinmoza.github.io/neonatal-sedation-guideline/#post)**: intubated neonates after cardiac surgery.
+- **[IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)**: transitioning off the IV drips (dex → clonidine, IV → enteral opioid).
+- **[Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)**: the full dose/titration/range table, all in one place.
 
 **2. Confirm the patient fits (Scope tab).**
-Inside Pre- and Post-Surgery, the first sub-tab is **Scope** — start here to check inclusion/exclusion before anything else.
+Inside Pre- and Post-Surgery, the first sub-tab is **Scope**. Start here to check inclusion/exclusion before anything else.
 - **Included:** intubated neonates < 30 days (pre- or post-cardiac surgery; non-surgical for the Pre pathway).
-- **Excluded:** paralyzed (continuous NMB), ECMO, end-of-life care, or pre-existing tolerance needing an individualized plan. If a patient hits an exclusion, flag it — this isn't the right tool.
+- **Excluded:** paralyzed (continuous NMB), ECMO, end-of-life care, or pre-existing tolerance needing an individualized plan. If a patient hits an exclusion, flag it. This isn't the right tool.
 
 **3. Work the sub-tabs left to right.** They follow the patient's course:
 **Scope** → **Starting Regimen** → **Escalation** (the nurse-driven part) → **Comfort Weaning**.
 
-> 💡 Tip: links jump straight to a tab — bookmark **#post** or **#dosing**. On a phone, the tabs and dosing table scroll sideways.
+> 💡 Tip: links jump straight to a tab, so bookmark **#post** or **#dosing**. On a phone, the tabs and dosing table scroll sideways.
 
 ---
 
@@ -68,10 +68,10 @@ It then launches from your home screen like any other app. 🚀
 
 ## 💬 We want your feedback
 
-Two role-specific forms — use the one that matches your role. Both anonymous, takes a couple of minutes.
+Two role-specific forms. Use the one that matches your role. Both anonymous, takes a couple of minutes.
 
-- **👉 [Nursing Feedback Form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUQ0pUNVRYUzk0SFAyVUJFVkdEVU5SRElGUi4u)** — for CICU nursing staff. Bedside experience, escalation steps, calculations, anything unclear.
-- **👉 [Provider Feedback Form (APPs, Fellows, Attendings)](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUNlYwN0lTN0lUNE43RlZGMlM3T1I3NFI4NS4u)** — clinical decision-making, escalation logic, dosing, weaning.
+- **👉 [Nursing Feedback Form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUQ0pUNVRYUzk0SFAyVUJFVkdEVU5SRElGUi4u)**: for CICU nursing staff. Bedside experience, escalation steps, calculations, anything unclear.
+- **👉 [Provider Feedback Form (APPs, Fellows, Attendings)](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUNlYwN0lTN0lUNE43RlZGMlM3T1I3NFI4NS4u)**: clinical decision-making, escalation logic, dosing, weaning.
 
 ---
 
@@ -87,7 +87,7 @@ For minor edits and full history, see the [Changelog](Changelog).
 
 ## 📊 Data Highlights: Why Our Guideline Looks Like This
 
-Real numbers from our center — the *why* behind how the guideline is built. 👇
+Real numbers from our center, showing the *why* behind how the guideline is built. 👇
 
 ### 💉 Same "opioid," very different exposure
 Different potencies plus how we dosed them meant exposure varied a lot by agent:
@@ -120,17 +120,17 @@ You'd expect a packed surgical schedule to mean more sedation. It doesn't. Expos
 
 ## Sections
 
-- **[Meeting Notes](Meeting-Notes)** — what we've discussed, dated chronologically
-- **[Decision Log](Decision-Log)** — record of group decisions and the reasoning behind them
-- **[Evidence Library](Evidence-Library)** — references that informed the guideline
-- **[FAQ / Clinical Pearls](FAQ-Clinical-Pearls)** — bedside clarifications that don't change the guideline itself
-- **[Training Materials](Training-Materials)** — onboarding and case-based teaching
-- **[Changelog](Changelog)** — full version history of the live guideline
+- **[Meeting Notes](Meeting-Notes)**: what we've discussed, dated chronologically
+- **[Decision Log](Decision-Log)**: record of group decisions and the reasoning behind them
+- **[Evidence Library](Evidence-Library)**: references that informed the guideline
+- **[FAQ / Clinical Pearls](FAQ-Clinical-Pearls)**: bedside clarifications that don't change the guideline itself
+- **[Training Materials](Training-Materials)**: onboarding and case-based teaching
+- **[Changelog](Changelog)**: full version history of the live guideline
 
 ## About this wiki
 
-- **Current guideline version:** **v1.0** — see [live site](https://rohinmoza.github.io/neonatal-sedation-guideline/) for full content.
+- **Current guideline version:** **v1.0**. See [live site](https://rohinmoza.github.io/neonatal-sedation-guideline/) for full content.
 - **Primary editor:** Rohin Moza
-- **Backup editor(s):** _TBD — fill in before launch_
+- **Backup editor(s):** _TBD, fill in before launch_
 - **Updates:** Posted to "What's new" when significant; major decisions also in the [Decision Log](Decision-Log).
 - **Bedside questions and feedback:** Use the [Nursing](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUQ0pUNVRYUzk0SFAyVUJFVkdEVU5SRElGUi4u) or [Provider](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUNlYwN0lTN0lUNE43RlZGMlM3T1I3NFI4NS4u) feedback forms above.
