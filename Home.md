@@ -47,6 +47,17 @@ Within a pathway, the sub-tabs follow the patient's course:
 - The cross-pathway links (e.g. "→ Post-Surgery Escalation Step 1") jump you between pathways when the patient's situation changes (like ending up on both drips).
 - On a phone the tabs scroll sideways. The dosing table scrolls sideways too if it's wider than your screen.
 
+## 👩‍⚕️ Nurse responsibilities at a glance
+
+The pathway runs on nurse-collected data. Core duties:
+- **Assess** sedation and pain scores **every 4 hours.**
+- **Reassess 30 min** after any intervention.
+- **Review PRN counts** every morning on rounds and after resolving any escalation. **Report PRN exposure on rounds for every patient.**
+- **Escalate the drip** when PRNs exceed threshold: **>3 non-procedural PRNs in 6h** or **>6 in 12h** → increase per the pathway's increments.
+- **Flag readiness to wean:** no non-procedural PRNs in the prior **12h** with stable hemodynamics and adequate scores.
+
+---
+
 ## 📱 Save it like an app (iPhone & Android)
 
 Add the [live guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) to your home screen for one-tap access. No app store, no download.
