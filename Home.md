@@ -43,10 +43,10 @@ Most recent project updates. For minor edits and the full release history, see t
 
 ## Guideline pathways (read-only — see live site)
 
-* __[Pre-Surgery / Non-Surgical Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#presurgery)__
-* __[Post-Surgery Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#postsurgery)__
-* __[IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)__
-* __[Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)__
+- **[Pre-Surgery / Non-Surgical Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#pre)**
+- **[Post-Surgery Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#post)**
+- **[IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)**
+- **[Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)**
 
 ## About this wiki
 
