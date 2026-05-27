@@ -108,13 +108,6 @@ Most recent project updates. For minor edits and the full release history, see t
 - **[Training Materials](Training-Materials)** — onboarding and case-based teaching
 - **[Changelog](Changelog)** — full version history of the live guideline
 
-## Guideline pathways (read-only — see live site)
-
-- **[Pre-Surgery / Non-Surgical Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#pre)**
-- **[Post-Surgery Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#post)**
-- **[IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)**
-- **[Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)**
-
 ## 📊 Data Highlights: Why Our Guideline Looks Like This
 
 Real numbers from our center, showing the *why* behind how the guideline is built. 👇
