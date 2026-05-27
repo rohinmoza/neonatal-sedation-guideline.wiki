@@ -6,6 +6,20 @@ This wiki tracks the ongoing work behind the [CICU Neonatal Sedation Guideline](
 
 ---
 
+## ⭐ What's the big deal? (Start here)
+
+New to this? Here's why the guideline exists and what makes it different, in 30 seconds.
+
+- **🎯 One standard approach, not ten.** Sedation used to vary by provider and by drug. The guideline replaces that with a single, predictable pathway, so the plan doesn't depend on who's on service.
+- **💊 Morphine-first.** Of the opioids we use, morphine gave the lowest opioid-equivalent exposure in our own data, and it's the best studied in neonates. It's the default unless there's a reason to deviate.
+- **📋 Score-driven escalation.** Clear, stepwise rules (RN-directed first, then provider) tied to actual sedation and pain scores, instead of ad hoc dose changes.
+- **🌉 Tighter bridging.** Start the IV-to-enteral bridge **only if you expect the drip off within 48–72h**, cutting the overlap that quietly drives up total exposure.
+- **📉 Less drift, less exposure.** The whole point: fewer days on sedation, less withdrawal, and a plan everyone can follow the same way.
+
+> 📊 Want the data behind these choices? See [Data Highlights](#-data-highlights-why-our-guideline-looks-like-this) below.
+
+---
+
 ## 💬 We want your feedback
 
 Two role-specific feedback forms — please use the one that matches your role. Both are anonymous and take just a couple of minutes.
