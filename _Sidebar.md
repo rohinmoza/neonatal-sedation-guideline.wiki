@@ -5,6 +5,7 @@
 
 **🚀 New here?**
 - [⭐ What's the big deal?](Home#-whats-the-big-deal-start-here)
+- [🚀 Go-live & measures](Home#-go-live-june-2--how-well-measure-it)
 - [🩺 The nursing role](Home#-the-nursing-role)
 - [🧭 How to use the guideline](Home#-how-to-use-the-guideline-page)
 - [📊 Data Highlights](Home#-data-highlights-why-our-guideline-looks-like-this)
