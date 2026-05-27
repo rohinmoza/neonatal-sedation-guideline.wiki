@@ -47,6 +47,28 @@ Within a pathway, the sub-tabs follow the patient's course:
 - The cross-pathway links (e.g. "→ Post-Surgery Escalation Step 1") jump you between pathways when the patient's situation changes (like ending up on both drips).
 - On a phone the tabs scroll sideways. The dosing table scrolls sideways too if it's wider than your screen.
 
+## 📱 Save it like an app (iPhone & Android)
+
+Add the [live guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) to your home screen for one-tap access. No app store, no download.
+
+**iPhone / iPad (Safari):**
+1. Open the [guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) in **Safari** (this won't work in Chrome on iOS).
+2. Tap the **Share** button (the square with an up arrow).
+3. Scroll down and tap **Add to Home Screen**.
+4. Name it (e.g. "Sedation Gtln") and tap **Add**.
+
+**Android (Chrome):**
+1. Open the [guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) in **Chrome**.
+2. Tap the **⋮** menu (top right).
+3. Tap **Add to Home screen** (or **Install app**, if it appears).
+4. Confirm the name and tap **Add**.
+
+Now it launches straight from your home screen like any other app. 🚀
+
+> 💡 It still needs internet to load the first time. Once open, it works offline for that session, but bookmark-style, not a true offline app.
+
+---
+
 > ⚠️ The wiki is the "why." The [live guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) is the "what" you use at bedside.
 
 ---
