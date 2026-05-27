@@ -47,7 +47,7 @@ Within a pathway, the sub-tabs follow the patient's course:
 - The cross-pathway links (e.g. "→ Post-Surgery Escalation Step 1") jump you between pathways when the patient's situation changes (like ending up on both drips).
 - On a phone the tabs scroll sideways. The dosing table scrolls sideways too if it's wider than your screen.
 
-## 👩‍⚕️ The nursing role
+## 🩺 The nursing role
 
 Nurses are at the heart of how this approach works. A few things make the biggest difference:
 - **Assess** sedation and pain scores **every 4 hours,** and **reassess 30 min** after any intervention.
