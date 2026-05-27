@@ -91,7 +91,7 @@ Most recent project updates. For minor edits and the full release history, see t
 
 | Date | Update | Page |
 |---|---|---|
-| 2026-05-27 | _Added "Data Highlights" — center data behind the guideline._ | [Home](Home) |
+| 2026-05-27 | _Added quick-start guide, navigation tips, and Data Highlights._ | [Home](Home) |
 
 ---
 
