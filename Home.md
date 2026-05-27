@@ -54,12 +54,12 @@ Real numbers from our center. Not vibes — this is what the data showed, and it
 
 ---
 
-### 💉 Why we standardized on morphine
-Two things stack here: these drugs have **different intrinsic potencies**, *and* the way we were actually dosing them widened the gap. Net result — very different morphine-equivalent exposure depending on which agent a patient was on:
-- Patients on **Fentanyl** ended up with **≈ 2.4×** morphine-equivalent exposure
-- Patients on **Dilaudid (hydromorphone)** ended up with **≈ 1.4×** morphine-equivalent exposure
+### 💉 Same "opioid," very different exposure
+Different potencies plus how we dosed them meant exposure varied a lot by agent:
+- **Fentanyl:** ≈ 2.4× morphine-equivalent exposure
+- **Dilaudid:** ≈ 1.4× morphine-equivalent exposure
 
-> **Takeaway:** picking the agent quietly picked the dose. That over-exposure is a big reason the guideline standardizes on **morphine** as first-line — it's the most predictable *and* the most studied opioid in neonates. One drug, one mental model, less drift.
+> **Takeaway:** the agent you pick sets the dose. That's why the guideline standardizes on **morphine** — most predictable, and best studied in neonates.
 ---
 
 ### 📈 The long-stay group keeps climbing
