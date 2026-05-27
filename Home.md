@@ -47,13 +47,12 @@ Within a pathway, the sub-tabs follow the patient's course:
 - The cross-pathway links (e.g. "→ Post-Surgery Escalation Step 1") jump you between pathways when the patient's situation changes (like ending up on both drips).
 - On a phone the tabs scroll sideways. The dosing table scrolls sideways too if it's wider than your screen.
 
-## 👩‍⚕️ Nurse responsibilities at a glance
+## 👩‍⚕️ The nursing role
 
-The pathway runs on nurse-collected data. Core duties:
-- **Assess** sedation and pain scores **every 4 hours.**
-- **Reassess 30 min** after any intervention.
-- **Review PRN counts** every morning on rounds and after resolving any escalation. **Report PRN exposure on rounds for every patient.**
-- **Escalate the drip** when PRNs exceed threshold: **>3 non-procedural PRNs in 6h** or **>6 in 12h** → increase per the pathway's increments.
+Nurses are at the heart of how this approach works. A few things make the biggest difference:
+- **Assess** sedation and pain scores **every 4 hours,** and **reassess 30 min** after any intervention.
+- **Review PRN counts at handoff,** and bring them to **morning and night rounds** so the team has the full picture.
+- **Escalate the drip** when PRNs add up: **>3 non-procedural PRNs in 6h** or **>6 in 12h** → increase per the pathway's increments.
 - **Flag readiness to wean:** no non-procedural PRNs in the prior **12h** with stable hemodynamics and adequate scores.
 
 ---
