@@ -10,13 +10,44 @@ This wiki tracks the ongoing work behind the [CICU Neonatal Sedation Guideline](
 
 New to this? Here's why the guideline exists and what makes it different, in 30 seconds.
 
+- **👩‍⚕️ Nurse-driven by design.** This is the headline. The first escalation steps are **RN-directed**: the bedside nurse can act on sedation and pain scores right away (matching opioid boluses, repeat doses) before a provider is even called. Nurses move first, providers step in only at the later steps. Faster response, less waiting, clearer ownership.
 - **🎯 One standard approach, not ten.** Sedation used to vary by provider and by drug. The guideline replaces that with a single, predictable pathway, so the plan doesn't depend on who's on service.
 - **💊 Morphine-first.** Of the opioids we use, morphine gave the lowest opioid-equivalent exposure in our own data, and it's the best studied in neonates. It's the default unless there's a reason to deviate.
-- **📋 Score-driven escalation.** Clear, stepwise rules (RN-directed first, then provider) tied to actual sedation and pain scores, instead of ad hoc dose changes.
+- **📋 Score-driven escalation.** Clear, stepwise rules tied to actual sedation and pain scores, instead of ad hoc dose changes.
 - **🌉 Tighter bridging.** Start the IV-to-enteral bridge **only if you expect the drip off within 48–72h**, cutting the overlap that quietly drives up total exposure.
-- **📉 Less drift, less exposure.** The whole point: fewer days on sedation, less withdrawal, and a plan everyone can follow the same way.
 
 > 📊 Want the data behind these choices? See [Data Highlights](#-data-highlights-why-our-guideline-looks-like-this) below.
+
+---
+
+## 🧭 How to use the guideline page
+
+The [live guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) is tab-based. Here's how to get around.
+
+**Step 1: Pick your pathway (top tabs).**
+- **[Pre-Surgery / Non-Surgical](https://rohinmoza.github.io/neonatal-sedation-guideline/#pre)** — intubated neonates before cardiac surgery, plus non-surgical patients.
+- **[Post-Surgery](https://rohinmoza.github.io/neonatal-sedation-guideline/#post)** — intubated neonates after cardiac surgery.
+- **[IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)** — how to transition off the IV drips (dex to clonidine, IV to enteral opioid).
+- **[Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)** — the full dose/titration/range table for every drug, in one place.
+
+**Step 2: Check you're in the right place (Scope tab).**
+Inside Pre-Surgery and Post-Surgery, the first sub-tab is **Scope**. Start here. It lists the **inclusion and exclusion criteria** so you can confirm the patient actually belongs on this pathway before doing anything else.
+- **Included:** intubated neonates < 30 days (pre- or post-cardiac surgery; non-surgical for the Pre pathway).
+- **Excluded:** continuous neuromuscular blockade (paralyzed), ECMO, end-of-life care, or pre-existing tolerance needing an individualized plan. If your patient hits an exclusion, this guideline isn't the right tool, so flag it.
+
+**Step 3: Work the sub-tabs left to right.**
+Within a pathway, the sub-tabs follow the patient's course:
+- **Scope** → who qualifies (above)
+- **Starting Regimen** → what to begin with
+- **Escalation** → what to do when scores are out of range (this is the nurse-driven stepwise part)
+- **Comfort Weaning** → when and how to come down
+
+**Handy shortcuts:**
+- Links jump straight to a tab. Bookmark **#post** for the post-surgery pathway, **#dosing** for the dose table.
+- The cross-pathway links (e.g. "→ Post-Surgery Escalation Step 1") jump you between pathways when the patient's situation changes (like ending up on both drips).
+- On a phone the tabs scroll sideways. The dosing table scrolls sideways too if it's wider than your screen.
+
+> ⚠️ The wiki is the "why." The [live guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) is the "what" you use at bedside.
 
 ---
 
