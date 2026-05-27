@@ -20,7 +20,7 @@ New to this? Here's what makes the guideline different, in 30 seconds.
 
 ---
 
-## 🚀 Go-live: June 2 + how we'll measure it
+## 🚀 Go-live & how we'll measure it
 
 > ### 🚀 Going live **June 2**
 > First interval findings after the **first 10 patients** complete the pathway, so we can spot early signal and course-correct fast.
@@ -30,17 +30,14 @@ New to this? Here's what makes the guideline different, in 30 seconds.
 What we're tracking (🟣 live at go-live · 🟡 build needed):
 
 **⚙️ Process** *(are we following the guideline?)*
-- 🟣 **Starting dose** — are we starting drips at the guideline dose?
-- 🟣 **Bolus-first** — are we bolusing before bumping the drip rate?
-- 🟣 **Wean adherence** — are we actively weaning patients who meet criteria?
-- 🟡 **Scoring frequency** — are we scoring pain and sedation on schedule?
+- 🟣 **Starting dose:** are we starting drips at the guideline dose?
+- 🟣 **Bolus-first:** are we bolusing before bumping the drip rate?
+- 🟣 **Wean adherence:** are we actively weaning patients who meet criteria?
+- 🟡 **Scoring frequency:** are we scoring pain and sedation on schedule?
 
-**📈 Outcome** *(is it working?)*
-🟣 Daily MME · 🟣 Daily benzo ME · 🟣 Dex/clonidine exposure · 🟣 IV/enteral overlap · 🟣 Vent days & CICU LOS
+**📈 Outcome** *(is it working?)* 🟣 Daily MME · 🟣 Daily benzo ME · 🟣 Dex/clonidine exposure · 🟣 IV/enteral overlap · 🟣 Vent days & CICU LOS
 
-**🛡️ Balancing** *(are we causing harm?)*
-🟣 Unplanned extubations/line removals/arrests · 🟡 Withdrawal (WAT-1) · 🟡 Delirium (CAP-D) · 🟡 Time at goal FLACC/SBS · 🟡 Staff burden
-
+**🛡️ Balancing** *(are we causing harm?)* 🟣 Unplanned extubations/line removals/arrests · 🟡 Withdrawal (WAT-1) · 🟡 Delirium (CAP-D) · 🟡 Time at goal FLACC/SBS · 🟡 Staff burden
 ---
 ## 🩺 The nursing role
 
