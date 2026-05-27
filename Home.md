@@ -22,7 +22,8 @@ New to this? Here's what makes the guideline different, in 30 seconds.
 
 ## 🚀 Go-live: June 2 + how we'll measure it
 
-**Live June 2.** First interval findings after the **first 10 patients** complete the pathway, so we can spot early signal and course-correct fast.
+> ### 🚀 Going live **June 2**
+> First interval findings after the **first 10 patients** complete the pathway, so we can spot early signal and course-correct fast.
 
 **🎯 SMART aim:** 20% reduction in opioid (MME), benzo (ME), and dex/clonidine exposure, plus IV/enteral overlap, within 6 months (neonates < 30 days).
 
