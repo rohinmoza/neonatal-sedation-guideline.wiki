@@ -48,9 +48,9 @@ Most recent project updates. For minor edits and the full release history, see t
 - **[IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)**
 - **[Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)**
 
-## 📊 Data Highlights — Why Our Guideline Looks Like This
+## 📊 Data Highlights: Why Our Guideline Looks Like This
 
-Real numbers from our center — the *why* behind how the guideline is built. 👇
+Real numbers from our center, showing the *why* behind how the guideline is built. 👇
 
 ---
 
@@ -59,35 +59,35 @@ Different potencies plus how we dosed them meant exposure varied a lot by agent:
 - **Fentanyl:** ≈ 2.4× morphine-equivalent exposure
 - **Dilaudid:** ≈ 1.4× morphine-equivalent exposure
 
-> **Takeaway:** the agent you pick sets the dose. In our hands, morphine meant the least opioid exposure — and it's the best studied in neonates. That's why the guideline standardizes on it.
+> **Takeaway:** the agent you pick sets the dose. In our hands, morphine meant the least opioid exposure, and it's the best studied in neonates. That's why the guideline standardizes on it.
 
 ---
 
 ### 📈 The long-stay group keeps climbing
-For patients who stay opioid-exposed, the dose doesn't plateau — it climbs steadily through **POD 16.** 😮‍💨
+For patients who stay opioid-exposed, the dose doesn't plateau. It climbs steadily through **POD 16.** 😮‍💨
 
 > **Takeaway:** tolerance compounds. Wean proactively, not late.
 
 ---
 
-### 🌉 Bridging is a season, not a quick swap
-Coming off the IV drips takes real, predictable time:
-- **Dex → clonidine:** ~**8–14 days** to fully come off dex
-- **IV → enteral opioids:** ~**5–6 days**
+### 🌉 The IV-to-PO overlap is running too long
+Right now, patients stay on IV *and* enteral agents together longer than they need to:
+- **Dex to clonidine:** ~**8–14 days** of overlap before dex fully stops
+- **IV to enteral opioids:** ~**5–6 days** of overlap
 - **Avg starting clonidine:** **2.2 mcg/kg/dose**
 
-> **Takeaway:** if you expect the drip off in 48–72h, these timelines tell you when to actually start.
+> **Takeaway:** that overlap is too long, and every extra day adds exposure. That's why the guideline says to start the bridge **only if you expect the IV drip off within 48–72h.**
 
 ---
 
 ### 🤯 Plot twist: busy OR days ≠ more sedation
-You'd expect a packed surgical schedule to mean more sedation. It doesn't — exposure is **not related to daily surgical volume.**
+You'd expect a packed surgical schedule to mean more sedation. It doesn't. Exposure is **not related to daily surgical volume.**
 
-> **Takeaway:** sedation load tracks patient factors, not unit busyness. Which is exactly why standardizing works.
+> **Takeaway:** sedation load tracks patient factors, not unit busyness. That's exactly why standardizing works.
 
 ---
 
-*Figures from our center's data. Clinical decisions follow the [published guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) — this is the "why," not the "what."*
+*Figures from our center's data. Clinical decisions follow the [published guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/), so treat this as the "why," not the "what."*
 
 ## About this wiki
 
