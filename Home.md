@@ -142,7 +142,6 @@ You'd expect a packed surgical schedule to mean more sedation. It doesn't. Expos
 ## Sections
 
 - **[Meeting Notes](Meeting-Notes)**: what we've discussed, dated chronologically
-- **[Decision Log](Decision-Log)**: record of group decisions and the reasoning behind them
 - **[Evidence Library](Evidence-Library)**: references that informed the guideline
 - **[FAQ / Clinical Pearls](FAQ-Clinical-Pearls)**: bedside clarifications that don't change the guideline itself
 - **[Training Materials](Training-Materials)**: onboarding and case-based teaching
@@ -152,6 +151,4 @@ You'd expect a packed surgical schedule to mean more sedation. It doesn't. Expos
 
 - **Current guideline version:** **v1.0**. See [live site](https://rohinmoza.github.io/neonatal-sedation-guideline/) for full content.
 - **Primary editor:** Rohin Moza
-- **Backup editor(s):** _TBD, fill in before launch_
-- **Updates:** Posted to "What's new" when significant; major decisions also in the [Decision Log](Decision-Log).
 - **Bedside questions and feedback:** Use the [Nursing](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUQ0pUNVRYUzk0SFAyVUJFVkdEVU5SRElGUi4u) or [Provider](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUNlYwN0lTN0lUNE43RlZGMlM3T1I3NFI4NS4u) feedback forms above.
