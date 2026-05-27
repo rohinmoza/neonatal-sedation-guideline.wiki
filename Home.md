@@ -54,13 +54,12 @@ Real numbers from our center. Not vibes — this is what the data showed, and it
 
 ---
 
-### 💉 Not all opioids pull the same weight
-Our patients start on **variable-strength opioids**, so "morphine-equivalent" exposure isn't apples to apples:
-- **Fentanyl** ≈ **2.4×** morphine-equivalent exposure
-- **Dilaudid (hydromorphone)** ≈ **1.4×** morphine-equivalent exposure
+### 💉 Same "opioid," very different load
+Two things stack here: these drugs have **different intrinsic potencies**, *and* the way we were actually dosing them widened the gap. Net result — very different morphine-equivalent exposure depending on which agent a patient was on:
+- Patients on **Fentanyl** ended up with **≈ 2.4×** morphine-equivalent exposure
+- Patients on **Dilaudid (hydromorphone)** ended up with **≈ 1.4×** morphine-equivalent exposure
 
-> **Takeaway:** "on an opioid" ≠ "same opioid load." The guideline accounts for this instead of treating every drip as equal.
-
+> **Takeaway:** picking the agent quietly picked the dose. That over-exposure is a big reason the guideline standardizes on **morphine** as first-line — it's the most predictable *and* the most studied opioid in neonates. One drug, one mental model, less drift.
 ---
 
 ### 📈 The long-stay group keeps climbing
