@@ -28,14 +28,17 @@ New to this? Here's what makes the guideline different, in 30 seconds.
 
 What we're tracking (🟣 live at go-live · 🟡 build needed):
 
-**⚙️ Process** *(are we following it?)*
-🟣 Starting dose vs. guideline · 🟣 Bolus dose & frequency · 🟣 Wean adherence · 🟡 Scoring frequency
+**⚙️ Process** *(are we following the guideline?)*
+- 🟣 **Starting dose** — are we starting drips at the guideline dose?
+- 🟣 **Bolus-first** — are we bolusing before bumping the drip rate?
+- 🟣 **Wean adherence** — are we actively weaning patients who meet criteria?
+- 🟡 **Scoring frequency** — are we scoring pain and sedation on schedule?
 
 **📈 Outcome** *(is it working?)*
 🟣 Daily MME · 🟣 Daily benzo ME · 🟣 Dex/clonidine exposure · 🟣 IV/enteral overlap · 🟣 Vent days & CICU LOS
 
-**🛡️ Balancing** *(is it safe?)*
-🟣 Unplanned extubations/line removals/arrests · 🟡 Withdrawal (WAT-1) · 🟡 Delirium (CAP-D) · 🟡 Time at goal · 🟡 Staff burden
+**🛡️ Balancing** *(are we causing harm?)*
+🟣 Unplanned extubations/line removals/arrests · 🟡 Withdrawal (WAT-1) · 🟡 Delirium (CAP-D) · 🟡 Time at goal FLACC/SBS · 🟡 Staff burden
 
 ---
 ## 🩺 The nursing role
