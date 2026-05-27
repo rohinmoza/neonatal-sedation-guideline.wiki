@@ -54,7 +54,7 @@ Real numbers from our center. Not vibes — this is what the data showed, and it
 
 ---
 
-### 💉 Same "opioid," very different load
+### 💉 Why we standardized on morphine
 Two things stack here: these drugs have **different intrinsic potencies**, *and* the way we were actually dosing them widened the gap. Net result — very different morphine-equivalent exposure depending on which agent a patient was on:
 - Patients on **Fentanyl** ended up with **≈ 2.4×** morphine-equivalent exposure
 - Patients on **Dilaudid (hydromorphone)** ended up with **≈ 1.4×** morphine-equivalent exposure
