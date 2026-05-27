@@ -19,6 +19,43 @@ New to this? Here's what makes the guideline different, in 30 seconds.
 > 📊 Want the data behind these choices? See [Data Highlights](#-data-highlights-why-our-guideline-looks-like-this) below.
 
 ---
+## 🚀 Go-live: June 2 + how we'll measure it
+
+**The guideline goes live June 2.** We'll report interval findings after the **first 10 patients** complete the pathway, so the team can see early signal and we can course-correct fast.
+
+**🎯 SMART aim:** 20% reduction in opioid (MME), benzo (ME), and dexmedetomidine/clonidine exposure, plus IV/enteral overlap, within 6 months, in neonates < 30 days.
+
+We're tracking three families of measures. 🟣 = live at go-live · 🟡 = manual or Epic build needed.
+
+**⚙️ Process — are we following the guideline?**
+| Measure | Source |
+|---|---|
+| 🟣 Starting infusion dose vs. guideline | MAR (guideline-defined) |
+| 🟣 Bolus dose & frequency before titration | MAR (adherence surrogate) |
+| 🟣 Wean schedule adherence | MAR rate-change cadence |
+| 🟡 Scoring frequency (FLACC, SBS, WAT-1, CAP-D) | Retrospective flowsheet |
+
+**📈 Outcome — is the aim moving?**
+| Measure | Source |
+|---|---|
+| 🟣 Daily MME per patient-day | SQL (opioid converter) |
+| 🟣 Daily benzo ME per patient-day | SQL (midaz equivalents) |
+| 🟣 Dexmedetomidine + clonidine exposure (mcg/kg/day) | SQL |
+| 🟣 IV/enteral overlap hours | Encounter-level |
+| 🟣 Ventilator days, CICU LOS | Encounter-level |
+
+**🛡️ Balancing — are we causing harm?**
+| Measure | Source |
+|---|---|
+| 🟣 Unplanned extubations / line removals / arrests | Safety event flag |
+| 🟡 WAT-1 ≥ 3 post-wean (withdrawal) | Retrospective flowsheet |
+| 🟡 CAP-D ≥ 9 (delirium) | Retrospective flowsheet |
+| 🟡 Time at goal FLACC/SBS | Retrospective flowsheet |
+| 🟡 Staff satisfaction & burden | Pulse survey (MS Forms) |
+
+> 💡 In plain terms: **Process** = are we doing it, **Outcome** = is it working, **Balancing** = is it safe.
+
+---
 
 ## 🩺 The nursing role
 
