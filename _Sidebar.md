@@ -16,7 +16,6 @@
 
 **Project pages**
 - [Meeting Notes](Meeting-Notes)
-- [Decision Log](Decision-Log)
 - [Changelog](Changelog)
 
 **Reference**
