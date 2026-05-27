@@ -50,7 +50,7 @@ Most recent project updates. For minor edits and the full release history, see t
 
 ## 📊 Data Highlights — Why Our Guideline Looks Like This
 
-Real numbers from our center. Not vibes — this is what the data showed, and it's the *why* behind how the guideline is built. 👇
+Real numbers from our center — the *why* behind how the guideline is built. 👇
 
 ---
 
@@ -59,34 +59,35 @@ Different potencies plus how we dosed them meant exposure varied a lot by agent:
 - **Fentanyl:** ≈ 2.4× morphine-equivalent exposure
 - **Dilaudid:** ≈ 1.4× morphine-equivalent exposure
 
-> **Takeaway:** the agent you pick sets the dose. That's why the guideline standardizes on **morphine** — most predictable, and best studied in neonates.
+> **Takeaway:** the agent you pick sets the dose. In our hands, morphine meant the least opioid exposure — and it's the best studied in neonates. That's why the guideline standardizes on it.
+
 ---
 
 ### 📈 The long-stay group keeps climbing
-For patients who remain opioid-exposed, the dose doesn't plateau — it's a **steady climb all the way to POD 16.** 😮‍💨
+For patients who stay opioid-exposed, the dose doesn't plateau — it climbs steadily through **POD 16.** 😮‍💨
 
-> **Takeaway:** tolerance compounds over time. This is the case for a structured, proactive wean plan rather than reacting late.
+> **Takeaway:** tolerance compounds. Wean proactively, not late.
 
 ---
 
 ### 🌉 Bridging is a season, not a quick swap
-Coming off the IV drips takes real, *predictable* time:
-- **Dexmedetomidine → clonidine:** usually an **8–14 day** bridge to fully come off dex
-- **IV opioids → enteral:** usually **5–6 days** to get off the IV
-- **Average starting clonidine dose:** **2.2 mcg/kg/dose**
+Coming off the IV drips takes real, predictable time:
+- **Dex → clonidine:** ~**8–14 days** to fully come off dex
+- **IV → enteral opioids:** ~**5–6 days**
+- **Avg starting clonidine:** **2.2 mcg/kg/dose**
 
-> **Takeaway:** if you expect the drip off in 48–72h, these timelines tell you when to *actually* start bridging — and they make discharge planning forecastable.
+> **Takeaway:** if you expect the drip off in 48–72h, these timelines tell you when to actually start.
 
 ---
 
 ### 🤯 Plot twist: busy OR days ≠ more sedation
-You'd assume a packed surgical schedule means more sedation exposure. **It doesn't.** Sedation exposure is **not related to daily surgical volume.**
+You'd expect a packed surgical schedule to mean more sedation. It doesn't — exposure is **not related to daily surgical volume.**
 
-> **Takeaway:** sedation load is driven by patient factors and practice patterns — not how busy the unit is. That's exactly why standardizing the approach pays off.
+> **Takeaway:** sedation load tracks patient factors, not unit busyness. Which is exactly why standardizing works.
 
 ---
 
-*Figures from our center's data. Clinical decisions still follow the [published guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) — this section is the "why," not the "what."*
+*Figures from our center's data. Clinical decisions follow the [published guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) — this is the "why," not the "what."*
 
 ## About this wiki
 
