@@ -24,7 +24,7 @@ Most recent project updates. For minor edits and the full release history, see t
 
 | Date | Update | Page |
 |---|---|---|
-| YYYY-MM-DD | _Project wiki launched. Initial structure and meeting notes posted._ | [Home](Home) |
+| 2026-05-27 | _Added "Data Highlights" — center data behind the guideline._ | [Home](Home) |
 
 ---
 
@@ -47,6 +47,47 @@ Most recent project updates. For minor edits and the full release history, see t
 - **[Post-Surgery Pathway](https://rohinmoza.github.io/neonatal-sedation-guideline/#post)**
 - **[IV → Enteral Bridge](https://rohinmoza.github.io/neonatal-sedation-guideline/#bridge)**
 - **[Dosing Reference](https://rohinmoza.github.io/neonatal-sedation-guideline/#dosing)**
+
+## 📊 Data Highlights — Why Our Guideline Looks Like This
+
+Real numbers from our center. Not vibes — this is what the data showed, and it's the *why* behind how the guideline is built. 👇
+
+---
+
+### 💉 Not all opioids pull the same weight
+Our patients start on **variable-strength opioids**, so "morphine-equivalent" exposure isn't apples to apples:
+- **Fentanyl** ≈ **2.4×** morphine-equivalent exposure
+- **Dilaudid (hydromorphone)** ≈ **1.4×** morphine-equivalent exposure
+
+> **Takeaway:** "on an opioid" ≠ "same opioid load." The guideline accounts for this instead of treating every drip as equal.
+
+---
+
+### 📈 The long-stay group keeps climbing
+For patients who remain opioid-exposed, the dose doesn't plateau — it's a **steady climb all the way to POD 16.** 😮‍💨
+
+> **Takeaway:** tolerance compounds over time. This is the case for a structured, proactive wean plan rather than reacting late.
+
+---
+
+### 🌉 Bridging is a season, not a quick swap
+Coming off the IV drips takes real, *predictable* time:
+- **Dexmedetomidine → clonidine:** usually an **8–14 day** bridge to fully come off dex
+- **IV opioids → enteral:** usually **5–6 days** to get off the IV
+- **Average starting clonidine dose:** **2.2 mcg/kg/dose**
+
+> **Takeaway:** if you expect the drip off in 48–72h, these timelines tell you when to *actually* start bridging — and they make discharge planning forecastable.
+
+---
+
+### 🤯 Plot twist: busy OR days ≠ more sedation
+You'd assume a packed surgical schedule means more sedation exposure. **It doesn't.** Sedation exposure is **not related to daily surgical volume.**
+
+> **Takeaway:** sedation load is driven by patient factors and practice patterns — not how busy the unit is. That's exactly why standardizing the approach pays off.
+
+---
+
+*Figures from our center's data. Clinical decisions still follow the [published guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/) — this section is the "why," not the "what."*
 
 ## About this wiki
 
