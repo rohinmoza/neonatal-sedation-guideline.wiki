@@ -137,9 +137,13 @@ You'd expect a packed surgical schedule to mean more sedation. It doesn't. Expos
 *Figures from our center's data. Clinical decisions follow the [published guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/), so treat this as the "why," not the "what."*
 
 ---
-## 🛏️ State Behavioral Scale (SBS)
+## 🧪 Assessment Tools
 
-A validated **sedation** assessment tool for mechanically ventilated infants and young children, scored from −3 (unresponsive) to +2 (agitated), with a target of **0 to −1** for most patients; it is **NOT** valid during neuromuscular blockade.
+Two validated-domain tools drive escalation and weaning: **SBS** for sedation and **r-FLACC** for pain. Score both **every 4 hours** and **reassess 30 min** after any intervention.
+
+### 🛏️ State Behavioral Scale (SBS) — Sedation
+
+A validated **sedation** tool for mechanically ventilated infants and young children, scored **−3 (unresponsive) to +2 (agitated)**. Target **0 to −1** for most patients. **NOT** valid during neuromuscular blockade.
 
 | SBS | Label | What You See at the Bedside |
 |---|---|---|
@@ -150,14 +154,12 @@ A validated **sedation** assessment tool for mechanically ventilated infants and
 | **+1** | Restless, difficult to calm | Squirming, frequent limb movements, intermittent coughing. May fight the ventilator intermittently. Slow to settle despite swaddling/pacifier/sucrose. Takes >2 minutes to console. |
 | **+2** | Agitated | Vigorous crying, thrashing, back arching. Sustained coughing/gagging. Fighting ventilator with marked asynchrony. Inconsolable. Risk of ETT dislodgement. |
 
-# Revised FLACC (r-FLACC) Scale
+### 🤕 Revised FLACC (r-FLACC) Scale — Pain
 
-> Observational pain tool used here for neonates. The r-FLACC adds open-ended
-> descriptors to each category for documenting individualized pain behaviors
-> (grimaces, tremors, posturing). It's validated for nonverbal/cognitively
-> impaired children — not neonates — so use here is an off-label extrapolation
-> by familiarity; validated neonatal tools include NIPS, PIPP-R, and N-PASS.
-> Each category scored **0–2**; total **0–10**.
+An observational **pain** tool. The r-FLACC adds open-ended descriptors to each category for documenting individualized pain behaviors (grimaces, tremors, posturing). Validated for nonverbal/cognitively impaired children — not neonates — so use here is an off-label extrapolation by familiarity; validated neonatal tools include NIPS, PIPP-R, and N-PASS.
+
+**Score each category 0–2; sum all five for a total of 0–10:**
+`0` relaxed/comfortable · `1–3` mild discomfort · `4–6` moderate pain · `7–10` severe pain
 
 | Category | 0 | 1 | 2 |
 |---|---|---|---|
@@ -166,10 +168,7 @@ A validated **sedation** assessment tool for mechanically ventilated infants and
 | **Activity** | Lying quietly, normal position, moves easily; regular, rhythmic respirations | Squirming, shifting back and forth, tense or guarded movements; mildly agitated, shallow/splinting respirations, intermittent sighs | Arched, rigid, or jerking; severe agitation, head banging; shivering (not rigors); breath holding, gasping or sharp intake of breath, severe splinting |
 | **Cry** | No cry/moan (awake or asleep) | Moans or whimpers, occasional complaint; occasional verbal outburst or grunt | Crying steadily, screams or sobs, frequent complaints; repeated outbursts, constant grunting |
 | **Consolability** | Content, relaxed | Reassured by occasional touching, hugging, or being talked to; distractible | Difficult to console or comfort; pushing away caregiver, resisting care or comfort measures |
-
-**Total score (sum of all five categories):**
-`0` relaxed/comfortable · `1–3` mild discomfort · `4–6` moderate pain · `7–10` severe pain
-
+---
 ## Sections
 
 - **[Meeting Notes](Meeting-Notes)**: what we've discussed, dated chronologically
