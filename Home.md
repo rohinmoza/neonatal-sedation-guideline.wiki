@@ -152,26 +152,26 @@ A validated **sedation** assessment tool for mechanically ventilated infants and
 
 # Revised FLACC (r-FLACC) Scale
 
-> Behavioral pain assessment for children who cannot self-report. Five categories,
-> each **0–2** → total **0–10**.
-> **0** relaxed · **1–3** mild · **4–6** moderate · **7–10** severe
+> Behavioral pain assessment for children who cannot self-report, including those
+> with cognitive impairment. Five categories, each scored **0–2** → total **0–10**.
 
-| Category | 0 | 1 | 2 |
+| Category | 0 — Relaxed/comfortable | 1 — Mild (1–3) | 2 — Moderate–severe (4–10) |
 |---|---|---|---|
-| **Face** | No particular expression or smile | Occasional grimace/frown, withdrawn; sad or worried | Constant grimace, quivering chin, clenched jaw; frightened/panicked |
-| **Legs** | Normal or relaxed; usual tone | Uneasy, restless, tense; occasional tremors | Kicking or drawn up; marked spasticity, constant tremors |
-| **Activity** | Lying quietly, moves easily; regular respirations | Squirming, guarded; mildly agitated, shallow/splinting respirations | Arched, rigid, jerking; severe agitation, head banging; breath holding |
-| **Cry** | No cry/moan | Moans, whimpers, occasional grunt | Crying steadily, screams/sobs; repeated outbursts |
-| **Consolability** | Content, relaxed | Reassured by touch, talking; distractible | Difficult to console; pushing away, resisting care |
+| **Face** | No particular expression or smile | Occasional grimace/frown, withdrawn, disinterested; appears sad or worried | Consistent grimace or frown, frequent/constant quivering chin, clenched jaw; distressed-looking face; expression of fright or panic |
+| **Legs** | Normal position or relaxed; usual tone and motion to limbs | Uneasy, restless, tense; occasional tremors | Kicking, or legs drawn up; marked increase in spasticity, constant tremors or jerking |
+| **Activity** | Lying quietly, normal position, moves easily; regular, rhythmic respirations | Squirming, shifting back and forth, tense or guarded movements; mildly agitated, shallow/splinting respirations, intermittent sighs | Arched, rigid, or jerking; severe agitation, head banging; shivering (not rigors); breath holding, gasping or sharp intake of breath, severe splinting |
+| **Cry** | No cry/moan (awake or asleep) | Moans or whimpers, occasional complaint; occasional verbal outburst or grunt | Crying steadily, screams or sobs, frequent complaints; repeated outbursts, constant grunting |
+| **Consolability** | Content, relaxed | Reassured by occasional touching, hugging, or being talked to; distractible | Difficult to console or comfort; pushing away caregiver, resisting care or comfort measures |
 
-## Score Interpretation
+**Total** = sum of all five categories. Higher scores indicate greater pain.
+**Reassess after interventions** to track change.
 
-| Score | Pain Level |
-|---|---|
-| 0 | Relaxed and comfortable |
-| 1–3 | Mild discomfort |
-| 4–6 | Moderate pain |
-| 7–10 | Severe discomfort / pain |
+## Notes
+
+- **Individualized descriptors:** open columns let caregivers add child-specific
+  pain behaviors — especially useful in children with cognitive impairment.
+- **Observational tool:** complements but does not replace self-report when the
+  child is able.
 
 ## Sections
 
