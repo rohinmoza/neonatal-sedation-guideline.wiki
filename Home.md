@@ -152,55 +152,17 @@ A validated **sedation** assessment tool for mechanically ventilated infants and
 
 # Revised FLACC (r-FLACC) Scale
 
-> Behavioral pain assessment for children who cannot self-report. Five
-> categories, each scored **0–2** → total **0–10**.
+> Behavioral pain assessment for children who cannot self-report. Five categories,
+> each **0–2** → total **0–10**.
+> **0** relaxed · **1–3** mild · **4–6** moderate · **7–10** severe
 
-## Categories
-
-<details>
-<summary><b>Face</b></summary>
-
-- **0** — No particular expression or smile
-- **1** — Occasional grimace/frown, withdrawn, disinterested; appears sad or worried
-- **2** — Consistent grimace/frown, frequent/constant quivering chin, clenched jaw; distressed; fright or panic
-
-</details>
-
-<details>
-<summary><b>Legs</b></summary>
-
-- **0** — Normal position or relaxed; usual tone and motion
-- **1** — Uneasy, restless, tense; occasional tremors
-- **2** — Kicking, or legs drawn up; marked increase in spasticity, constant tremors or jerking
-
-</details>
-
-<details>
-<summary><b>Activity</b></summary>
-
-- **0** — Lying quietly, normal position, moves easily; regular, rhythmic respirations
-- **1** — Squirming, shifting, guarded movements; mildly agitated, shallow/splinting respirations, intermittent sighs
-- **2** — Arched, rigid, or jerking; severe agitation, head banging; shivering; breath holding, gasping, severe splinting
-
-</details>
-
-<details>
-<summary><b>Cry</b></summary>
-
-- **0** — No cry/moan (awake or asleep)
-- **1** — Moans or whimpers, occasional complaint; occasional verbal outburst or grunt
-- **2** — Crying steadily, screams or sobs, frequent complaints; repeated outbursts, constant grunting
-
-</details>
-
-<details>
-<summary><b>Consolability</b></summary>
-
-- **0** — Content, relaxed
-- **1** — Reassured by occasional touching, hugging, talking; distractible
-- **2** — Difficult to console; pushing away caregiver, resisting care or comfort measures
-
-</details>
+| Category | 0 | 1 | 2 |
+|---|---|---|---|
+| **Face** | No particular expression or smile | Occasional grimace/frown, withdrawn; sad or worried | Constant grimace, quivering chin, clenched jaw; frightened/panicked |
+| **Legs** | Normal or relaxed; usual tone | Uneasy, restless, tense; occasional tremors | Kicking or drawn up; marked spasticity, constant tremors |
+| **Activity** | Lying quietly, moves easily; regular respirations | Squirming, guarded; mildly agitated, shallow/splinting respirations | Arched, rigid, jerking; severe agitation, head banging; breath holding |
+| **Cry** | No cry/moan | Moans, whimpers, occasional grunt | Crying steadily, screams/sobs; repeated outbursts |
+| **Consolability** | Content, relaxed | Reassured by touch, talking; distractible | Difficult to console; pushing away, resisting care |
 
 ## Score Interpretation
 
