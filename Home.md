@@ -152,12 +152,12 @@ A validated **sedation** assessment tool for mechanically ventilated infants and
 
 # Revised FLACC (r-FLACC) Scale
 
-> Observational pain assessment. The r-FLACC adds open-ended descriptors to each
-> category, letting caregivers document a child's individualized pain behaviors
-> (e.g., specific grimaces, tremors, or posturing unique to that child). It was
-> developed for nonverbal and cognitively impaired children rather than neonates
-> per se; we use it here by familiarity with the tool. Each category scored
-> **0–2**; total **0–10**.
+> Observational pain tool used here for neonates. The r-FLACC adds open-ended
+> descriptors to each category for documenting individualized pain behaviors
+> (grimaces, tremors, posturing). It's validated for nonverbal/cognitively
+> impaired children — not neonates — so use here is an off-label extrapolation
+> by familiarity; validated neonatal tools include NIPS, PIPP-R, and N-PASS.
+> Each category scored **0–2**; total **0–10**.
 
 | Category | 0 | 1 | 2 |
 |---|---|---|---|
