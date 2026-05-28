@@ -139,7 +139,7 @@ You'd expect a packed surgical schedule to mean more sedation. It doesn't. Expos
 ---
 ## 🧪 Assessment Tools
 
-Two validated-domain tools drive escalation and weaning: **SBS** for sedation and **r-FLACC** for pain. Score both **every 4 hours** and **reassess 30 min** after any intervention.
+Two tools drive escalation and weaning: **SBS** for sedation and **r-FLACC** for pain. Score both **every 4 hours** and **reassess 30 min** after any intervention.
 
 ### 🛏️ State Behavioral Scale (SBS) — Sedation
 
@@ -156,7 +156,7 @@ A validated **sedation** tool for mechanically ventilated infants and young chil
 
 ### 🤕 Revised FLACC (r-FLACC) Scale — Pain
 
-An observational **pain** tool. The r-FLACC adds open-ended descriptors to each category for documenting individualized pain behaviors (grimaces, tremors, posturing). It's validated for nonverbal/cognitively impaired children rather than neonates; we use it here because our institution and nursing staff are already familiar with it (validated neonatal pain tools include NIPS, PIPP-R, N-PASS, and COMFORT-B).
+An observational **pain** tool. The r-FLACC adds open-ended descriptors to each category for documenting individualized pain behaviors (grimaces, tremors, posturing). Validated in nonverbal and cognitively impaired children rather than neonates; used here for consistency with established institutional and nursing practice. (Neonatal pain tools include N-PASS, COMFORT-B, NIPS, PIPP-R).
 
 **Score each category 0–2; sum all five (total 0–10):**
 
