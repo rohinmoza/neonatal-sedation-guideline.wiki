@@ -141,14 +141,18 @@ You'd expect a packed surgical schedule to mean more sedation. It doesn't. Expos
 
 Sedation assessment for mechanically ventilated pediatric patients. Ranges **−3 (unresponsive)** to **+2 (agitated)**. For most ventilated patients, the target is **0 to −1**.
 
-| SBS | Label | Definition |
+## 🛏️ State Behavioral Scale (SBS) — Bedside Guide
+
+What each SBS level actually looks like at the bedside. Ranges **−3 (unresponsive)** to **+2 (agitated)**; target for most ventilated patients is **−1**.
+
+| SBS | Label | What You See at the Bedside |
 |---|---|---|
-| **−3** | Unresponsive | No response to voice, gentle touch, or noxious stimuli (planned ETT suctioning or ≤5 sec nail-bed pressure). No spontaneous respiratory effort, no coughing, no attentiveness, no movement. |
-| **−2** | Responsive to noxious stimuli | No response to voice or gentle touch, but responds to noxious stimuli (e.g., planned ETT suctioning or ≤5 sec nail-bed pressure). May have some respiratory drive and minimal movement. |
-| **−1** | Responsive to gentle touch or voice | Responds to voice and/or gentle touch. May have spontaneous respiratory effort, some attentiveness to care provider, and tolerates care. |
-| **0** | Awake and able to calm | Spontaneously awake with adequate respiratory drive. Attentive to care provider. May be briefly fussy but is easily consoled and calms with minimal intervention. Tolerates care. |
-| **+1** | Restless and difficult to calm | Awake, restless, and fidgety. May have increased coughing, intermittent intolerance of ventilation, and difficulty being consoled. Requires sustained effort to calm. |
-| **+2** | Agitated | Actively agitated, crying, or distressed. May be coughing frequently, fighting the ventilator, and unable to be consoled. Unsafe movement that may require restraint. |
+| **−3** | Unresponsive | No response to voice, touch, or routine ETT suctioning. No spontaneous breaths over ventilator. No cough/gag with suctioning. Flaccid, no facial movement. |
+| **−2** | Responsive only to suctioning | No response to voice or touch. During routine ETT suctioning: grimace, brief limb withdrawal, or triggered breath. Quickly returns to unresponsive state. |
+| **−1** | Responsive to voice or gentle touch | Opens eyes or grimaces to voice or gentle stroking. Some spontaneous breaths. Tolerates routine care (repositioning, oral care). Settles easily. **Target for most ventilated patients.** |
+| **0** | Awake and able to calm | Spontaneously awake, eyes open. May briefly fuss with care but easily consoled with swaddling, containment, or pacifier within 2 minutes. Tolerates ventilation. |
+| **+1** | Restless, difficult to calm | Squirming, frequent limb movements, intermittent coughing. May fight the ventilator intermittently. Slow to settle despite swaddling/pacifier/sucrose. Takes >2 minutes to console. |
+| **+2** | Agitated | Vigorous crying, thrashing, back arching. Sustained coughing/gagging. Fighting ventilator with marked asynchrony. Inconsolable. Risk of ETT dislodgement. |
 
 # Revised FLACC (r-FLACC) Scale
 
