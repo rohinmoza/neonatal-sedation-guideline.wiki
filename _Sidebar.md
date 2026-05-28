@@ -9,6 +9,7 @@
 - [🩺 The nursing role](Home#-the-nursing-role)
 - [🧭 How to use the guideline](Home#-how-to-use-the-guideline-page)
 - [📊 Data Highlights](Home#-data-highlights-why-our-guideline-looks-like-this)
+- [🧪 Assessment Tools (SBS & r-FLACC)](Home#-assessment-tools)
 
 **💬 Feedback (please!)**
 - [👉 Nursing Form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xex6ojCUf0WAt5P4e4-ipZLR9lAnycNMjZ8FFj0ik7NUQ0pUNVRYUzk0SFAyVUJFVkdEVU5SRElGUi4u)
