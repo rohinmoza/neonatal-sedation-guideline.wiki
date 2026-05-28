@@ -138,6 +138,39 @@ You'd expect a packed surgical schedule to mean more sedation. It doesn't. Expos
 
 ---
 
+# Revised FLACC (r-FLACC) Scale
+
+The **Revised FLACC (r-FLACC)** is a behavioral pain assessment tool adapted for children who may not be able to self-report pain, including those with cognitive impairment. It builds on the original FLACC by adding specific behavioral descriptors and allowing caregiver-identified individualized behaviors. Each of five categories is scored **0–2**, giving a **total score of 0–10**.
+
+## Scoring Table
+
+| Category | 0 | 1 | 2 |
+|---|---|---|---|
+| **Face** | No particular expression or smile | Occasional grimace/frown, withdrawn, disinterested; appears sad or worried | Consistent grimace or frown, frequent/constant quivering chin, clenched jaw; distressed-looking face; expression of fright or panic |
+| **Legs** | Normal position or relaxed; usual tone and motion to limbs | Uneasy, restless, tense; occasional tremors | Kicking, or legs drawn up; marked increase in spasticity, constant tremors or jerking |
+| **Activity** | Lying quietly, normal position, moves easily; regular, rhythmic respirations | Squirming, shifting back and forth, tense or guarded movements; mildly agitated, shallow/splinting respirations, intermittent sighs | Arched, rigid, or jerking; severe agitation, head banging; shivering (not rigors); breath holding, gasping or sharp intake of breath, severe splinting |
+| **Cry** | No cry/moan (awake or asleep) | Moans or whimpers, occasional complaint; occasional verbal outburst or grunt | Crying steadily, screams or sobs, frequent complaints; repeated outbursts, constant grunting |
+| **Consolability** | Content, relaxed | Reassured by occasional touching, hugging, or being talked to; distractible | Difficult to console or comfort; pushing away caregiver, resisting care or comfort measures |
+
+## Total Score Interpretation
+
+| Score | Pain Level |
+|---|---|
+| 0 | Relaxed and comfortable |
+| 1–3 | Mild discomfort |
+| 4–6 | Moderate pain |
+| 7–10 | Severe discomfort / pain |
+
+## Notes
+
+- The r-FLACC permits **individualized descriptors**: open columns let caregivers add child-specific pain behaviors, which is especially useful in children with cognitive impairment.
+- Assess for at least **2–5 minutes** of observation where possible; observe the child awake or asleep.
+- This is an **observational** tool; it complements but does not replace self-report where the child is able.
+
+## References
+
+- Malviya S, Voepel-Lewis T, Burke C, Merkel S, Tait AR. The revised FLACC observational pain tool: improved reliability and validity for pain assessment in children with cognitive impairment. *Paediatr Anaesth.* 2006;16(3):258-265.
+
 ## Sections
 
 - **[Meeting Notes](Meeting-Notes)**: what we've discussed, dated chronologically
