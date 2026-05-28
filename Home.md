@@ -158,8 +158,10 @@ A validated **sedation** tool for mechanically ventilated infants and young chil
 
 An observational **pain** tool. The r-FLACC adds open-ended descriptors to each category for documenting individualized pain behaviors (grimaces, tremors, posturing). Validated in nonverbal and cognitively impaired children rather than neonates; used here for consistency with established institutional and nursing practice. (Neonatal pain tools include N-PASS, COMFORT-B, NIPS, PIPP-R).
 
-🎯 **Score each category 0–2 and Sum all five categories (total 0–10).** 🟢 0 relaxed · 🟡 1–3 mild · 🟠 4–6 moderate · 🔴 7–10 severe.
-🚨≥4: Consider analgesia
+🎯 **Score each category 0–2, then sum all five (total 0–10).**
+🟢 0 relaxed · 🟡 1–3 mild · 🟠 4–6 moderate · 🔴 7–10 severe
+
+🚨 **≥ 4 → consider analgesia**
 
 | Category | 0 | 1 | 2 |
 |---|---|---|---|
