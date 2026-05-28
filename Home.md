@@ -152,10 +152,14 @@ A validated **sedation** assessment tool for mechanically ventilated infants and
 
 # Revised FLACC (r-FLACC) Scale
 
-> Behavioral pain assessment for children who cannot self-report, including those
-> with cognitive impairment. Five categories, each scored **0–2** → total **0–10**.
+> Observational pain assessment. The r-FLACC adds open-ended descriptors to each
+> category, letting caregivers document a child's individualized pain behaviors
+> (e.g., specific grimaces, tremors, or posturing unique to that child). It was
+> developed for nonverbal and cognitively impaired children rather than neonates
+> per se; we use it here by familiarity with the tool. Each category scored
+> **0–2**; total **0–10**.
 
-| Category | 0 — Relaxed/comfortable | 1 — Mild (1–3) | 2 — Moderate–severe (4–10) |
+| Category | 0 | 1 | 2 |
 |---|---|---|---|
 | **Face** | No particular expression or smile | Occasional grimace/frown, withdrawn, disinterested; appears sad or worried | Consistent grimace or frown, frequent/constant quivering chin, clenched jaw; distressed-looking face; expression of fright or panic |
 | **Legs** | Normal position or relaxed; usual tone and motion to limbs | Uneasy, restless, tense; occasional tremors | Kicking, or legs drawn up; marked increase in spasticity, constant tremors or jerking |
@@ -163,15 +167,8 @@ A validated **sedation** assessment tool for mechanically ventilated infants and
 | **Cry** | No cry/moan (awake or asleep) | Moans or whimpers, occasional complaint; occasional verbal outburst or grunt | Crying steadily, screams or sobs, frequent complaints; repeated outbursts, constant grunting |
 | **Consolability** | Content, relaxed | Reassured by occasional touching, hugging, or being talked to; distractible | Difficult to console or comfort; pushing away caregiver, resisting care or comfort measures |
 
-**Total** = sum of all five categories. Higher scores indicate greater pain.
-**Reassess after interventions** to track change.
-
-## Notes
-
-- **Individualized descriptors:** open columns let caregivers add child-specific
-  pain behaviors — especially useful in children with cognitive impairment.
-- **Observational tool:** complements but does not replace self-report when the
-  child is able.
+**Total score (sum of all five categories):**
+`0` relaxed/comfortable · `1–3` mild discomfort · `4–6` moderate pain · `7–10` severe pain
 
 ## Sections
 
