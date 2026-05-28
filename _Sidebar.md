@@ -3,7 +3,7 @@
 
 [🏠 Home](Home)
 
-**🚀 New here?**
+**📄 On the Home page**
 - [⭐ What's the big deal?](Home#-whats-the-big-deal-start-here)
 - [🚀 Go-live & measures](Home#-go-live-june-2--how-well-measure-it)
 - [🩺 The nursing role](Home#-the-nursing-role)
