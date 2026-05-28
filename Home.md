@@ -145,7 +145,7 @@ What each SBS level actually looks like at the bedside. Ranges **−3 (unrespons
 |---|---|---|
 | **−3** | Unresponsive | No response to voice, touch, or routine ETT suctioning. No spontaneous breaths over ventilator. No cough/gag with suctioning. Flaccid, no facial movement. |
 | **−2** | Responsive only to suctioning | No response to voice or touch. During routine ETT suctioning: grimace, brief limb withdrawal, or triggered breath. Quickly returns to unresponsive state. |
-| **−1** | Responsive to voice or gentle touch | Opens eyes or grimaces to voice or gentle stroking. Some spontaneous breaths. Tolerates routine care (repositioning, oral care). Settles easily. **Target for most ventilated patients.** |
+| **−1** | Responsive to voice or gentle touch | Opens eyes or grimaces to voice or gentle stroking. Some spontaneous breaths. Tolerates routine care (repositioning, oral care). Settles easily. |
 | **0** | Awake and able to calm | Spontaneously awake, eyes open. May briefly fuss with care but easily consoled with swaddling, containment, or pacifier within 2 minutes. Tolerates ventilation. |
 | **+1** | Restless, difficult to calm | Squirming, frequent limb movements, intermittent coughing. May fight the ventilator intermittently. Slow to settle despite swaddling/pacifier/sucrose. Takes >2 minutes to console. |
 | **+2** | Agitated | Vigorous crying, thrashing, back arching. Sustained coughing/gagging. Fighting ventilator with marked asynchrony. Inconsolable. Risk of ETT dislodgement. |
