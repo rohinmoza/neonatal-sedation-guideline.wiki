@@ -151,30 +151,65 @@ A validated **sedation** assessment tool for mechanically ventilated infants and
 | **+2** | Agitated | Vigorous crying, thrashing, back arching. Sustained coughing/gagging. Fighting ventilator with marked asynchrony. Inconsolable. Risk of ETT dislodgement. |
 
 # Revised FLACC (r-FLACC) Scale
-The **Revised FLACC (r-FLACC)** is a behavioral pain assessment tool adapted for children who may not be able to self-report pain, including those with cognitive impairment. It builds on the original FLACC by adding specific behavioral descriptors and allowing caregiver-identified individualized behaviors. Each of five categories is scored **0–2**, giving a **total score of 0–10**.
 
-## Scoring Table
-| Category | 0 | 1 | 2 |
-|---|---|---|---|
-| **Face** | No particular expression or smile | Occasional grimace/frown, withdrawn, disinterested; appears sad or worried | Consistent grimace or frown, frequent/constant quivering chin, clenched jaw; distressed-looking face; expression of fright or panic |
-| **Legs** | Normal position or relaxed; usual tone and motion to limbs | Uneasy, restless, tense; occasional tremors | Kicking, or legs drawn up; marked increase in spasticity, constant tremors or jerking |
-| **Activity** | Lying quietly, normal position, moves easily; regular, rhythmic respirations | Squirming, shifting back and forth, tense or guarded movements; mildly agitated, shallow/splinting respirations, intermittent sighs | Arched, rigid, or jerking; severe agitation, head banging; shivering (not rigors); breath holding, gasping or sharp intake of breath, severe splinting |
-| **Cry** | No cry/moan (awake or asleep) | Moans or whimpers, occasional complaint; occasional verbal outburst or grunt | Crying steadily, screams or sobs, frequent complaints; repeated outbursts, constant grunting |
-| **Consolability** | Content, relaxed | Reassured by occasional touching, hugging, or being talked to; distractible | Difficult to console or comfort; pushing away caregiver, resisting care or comfort measures |
+> Behavioral pain assessment for children who cannot self-report. Five
+> categories, each scored **0–2** → total **0–10**.
 
-## Total Score Interpretation
+## Categories
+
+<details>
+<summary><b>Face</b></summary>
+
+- **0** — No particular expression or smile
+- **1** — Occasional grimace/frown, withdrawn, disinterested; appears sad or worried
+- **2** — Consistent grimace/frown, frequent/constant quivering chin, clenched jaw; distressed; fright or panic
+
+</details>
+
+<details>
+<summary><b>Legs</b></summary>
+
+- **0** — Normal position or relaxed; usual tone and motion
+- **1** — Uneasy, restless, tense; occasional tremors
+- **2** — Kicking, or legs drawn up; marked increase in spasticity, constant tremors or jerking
+
+</details>
+
+<details>
+<summary><b>Activity</b></summary>
+
+- **0** — Lying quietly, normal position, moves easily; regular, rhythmic respirations
+- **1** — Squirming, shifting, guarded movements; mildly agitated, shallow/splinting respirations, intermittent sighs
+- **2** — Arched, rigid, or jerking; severe agitation, head banging; shivering; breath holding, gasping, severe splinting
+
+</details>
+
+<details>
+<summary><b>Cry</b></summary>
+
+- **0** — No cry/moan (awake or asleep)
+- **1** — Moans or whimpers, occasional complaint; occasional verbal outburst or grunt
+- **2** — Crying steadily, screams or sobs, frequent complaints; repeated outbursts, constant grunting
+
+</details>
+
+<details>
+<summary><b>Consolability</b></summary>
+
+- **0** — Content, relaxed
+- **1** — Reassured by occasional touching, hugging, talking; distractible
+- **2** — Difficult to console; pushing away caregiver, resisting care or comfort measures
+
+</details>
+
+## Score Interpretation
+
 | Score | Pain Level |
 |---|---|
 | 0 | Relaxed and comfortable |
 | 1–3 | Mild discomfort |
 | 4–6 | Moderate pain |
 | 7–10 | Severe discomfort / pain |
-
-The total is the sum of all five categories. Higher scores indicate greater pain; reassess after interventions to track change.
-
-## Notes
-- The r-FLACC permits **individualized descriptors**: open columns let caregivers add child-specific pain behaviors, especially useful in children with cognitive impairment.
-- This is an **observational** tool; it complements but does not replace self-report where the child is able.
 
 ## Sections
 
