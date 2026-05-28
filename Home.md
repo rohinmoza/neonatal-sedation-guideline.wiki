@@ -137,6 +137,18 @@ You'd expect a packed surgical schedule to mean more sedation. It doesn't. Expos
 *Figures from our center's data. Clinical decisions follow the [published guideline](https://rohinmoza.github.io/neonatal-sedation-guideline/), so treat this as the "why," not the "what."*
 
 ---
+## 🛏️ State Behavioral Scale (SBS)
+
+Sedation assessment for mechanically ventilated pediatric patients. Ranges **−3 (unresponsive)** to **+2 (agitated)**. For most ventilated patients, the target is **−1**.
+
+| SBS | Label | Definition |
+|---|---|---|
+| **−3** | Unresponsive | No response to voice, gentle touch, or noxious stimuli (planned ETT suctioning or ≤5 sec nail-bed pressure). No spontaneous respiratory effort, no coughing, no attentiveness, no movement. |
+| **−2** | Responsive to noxious stimuli | No response to voice or gentle touch, but responds to noxious stimuli (e.g., planned ETT suctioning or ≤5 sec nail-bed pressure). May have some respiratory drive and minimal movement. |
+| **−1** | Responsive to gentle touch or voice | Responds to voice and/or gentle touch. May have spontaneous respiratory effort, some attentiveness to care provider, and tolerates care. **Target sedation level for most ventilated pediatric patients.** |
+| **0** | Awake and able to calm | Spontaneously awake with adequate respiratory drive. Attentive to care provider. May be briefly fussy but is easily consoled and calms with minimal intervention. Tolerates care. |
+| **+1** | Restless and difficult to calm | Awake, restless, and fidgety. May have increased coughing, intermittent intolerance of ventilation, and difficulty being consoled. Requires sustained effort to calm. |
+| **+2** | Agitated | Actively agitated, crying, or distressed. May be coughing frequently, fighting the ventilator, and unable to be consoled. Unsafe movement that may require restraint. |
 
 # Revised FLACC (r-FLACC) Scale
 
