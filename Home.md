@@ -139,11 +139,7 @@ You'd expect a packed surgical schedule to mean more sedation. It doesn't. Expos
 ---
 ## 🛏️ State Behavioral Scale (SBS)
 
-Sedation assessment for mechanically ventilated pediatric patients. Ranges **−3 (unresponsive)** to **+2 (agitated)**. For most ventilated patients, the target is **0 to −1**.
-
-## 🛏️ State Behavioral Scale (SBS) — Bedside Guide
-
-What each SBS level actually looks like at the bedside. Ranges **−3 (unresponsive)** to **+2 (agitated)**; target for most ventilated patients is **−1**.
+What each SBS level actually looks like at the bedside. Ranges **−3 (unresponsive)** to **+2 (agitated)**; target for most ventilated patients is **0 to −1**.
 
 | SBS | Label | What You See at the Bedside |
 |---|---|---|
