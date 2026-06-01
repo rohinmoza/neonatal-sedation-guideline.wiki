@@ -201,7 +201,7 @@ Picking the wrong chart for the data is the most common SPC error. Two simple ru
 
 Ten patients is too few for real control limits, so we start with a **run chart**: just the points and a **median** line. Even here we can spot signal using simple run rules, like **6+ points in a row on one side of the median**, or a steady trend.
 
-![Run chart example](RUN_CHART_IMAGE)
+<img width="1612" height="825" alt="chart_run" src="https://github.com/user-attachments/assets/c5e16f14-f017-42bf-9298-e82bbcc689ec" />
 
 > *Reading it:* the early interval check after the first 10 patients is for **course-correcting fast**, not declaring victory. If the points drift the right way and trip a run rule, we're on track.
 
@@ -209,7 +209,7 @@ Ten patients is too few for real control limits, so we start with a **run chart*
 
 Process measures change before outcomes do, so they tell us early whether the guideline is actually being *delivered* at the bedside. We set a baseline level, then watch for a **sustained shift** to a new, better level.
 
-![P-chart example](PCHART_IMAGE)
+<img width="1569" height="825" alt="chart_pchart" src="https://github.com/user-attachments/assets/cc247d39-e8f4-4c32-a17a-4998dbc861b7" />
 
 > *Reading it:* **8+ points above the old baseline** is a special-cause signal, the new way of practicing has taken hold. If process measures **don't** move, then any change in outcomes probably isn't ours.
 
@@ -217,7 +217,7 @@ Process measures change before outcomes do, so they tell us early whether the gu
 
 For exposure (our [SMART aim](#-go-live-june-2--how-well-measure-it): 20% reduction), we plot each patient's value over time. Improvement isn't one or two low patients (that's noise), it's a **sustained shift below the baseline mean**. When we see it, we **recalculate the limits** at the new level and that becomes the proof.
 
-![I-chart example](ICHART_IMAGE)
+<img width="1599" height="825" alt="chart_ichart" src="https://github.com/user-attachments/assets/33d59f3f-ab3c-4595-8e59-5544454cec5c" />
 
 > *Reading it:* a run of points holding below the old average is the durable reduction we're after. Hitting the aim = a new average **≥ 20% below baseline**, confirmed by the shift, not by eyeballing.
 
