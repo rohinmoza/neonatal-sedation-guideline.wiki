@@ -171,6 +171,68 @@ Score each category 0–2, then sum all five (total 0–10): 0 relaxed · 1–3 
 | **Cry** | No cry/moan (awake or asleep) | Moans or whimpers, occasional complaint; occasional verbal outburst or grunt | Crying steadily, screams or sobs, frequent complaints; repeated outbursts, constant grunting |
 | **Consolability** | Content, relaxed | Reassured by occasional touching, hugging, or being talked to; distractible | Difficult to console or comfort; pushing away caregiver, resisting care or comfort measures |
 ---
+## 📐 How we'll know it's working (our QI method)
+
+New to quality improvement? Here's the whole approach in plain language, then the charts you'll actually be reading.
+
+### The one idea behind everything
+
+We don't judge success by a before-and-after average. A single average can move for a hundred reasons (a few sick patients, a busy month, luck). Instead we plot every data point **over time** and use **statistical process control (SPC)** to tell *real, durable change* apart from *normal noise*. That's the difference between "the number looks lower" and "we actually changed how this unit practices."
+
+### Three kinds of measures, always together
+
+Tracking only outcomes is the classic mistake: the needle moves and you can't tell why, or whether you broke something else. So we watch three families at once (these map to [what we're tracking](#-go-live-june-2--how-well-measure-it) above):
+
+- **⚙️ Process — *are we doing the protocol?*** (bolus-first, starting dose, scoring on schedule, weaning when eligible). These move **first** and are your early warning system.
+- **📈 Outcome — *is the patient better off?*** (daily MME, benzo ME, dex/clonidine exposure, IV/enteral overlap, vent days, LOS). This is the headline, but it lags.
+- **🛡️ Balancing — *did we cause harm elsewhere?*** (unplanned extubations, withdrawal/WAT-1, delirium/CAP-D, time at goal score, staff burden). These keep "less sedation" from quietly becoming "under-sedation."
+
+> **The whole game in one line:** **process up + outcome down + balancing flat = real improvement.** Any other combination means something else is going on, and it's worth a pause before celebrating.
+
+### The charts we use (and why the type matters)
+
+Picking the wrong chart for the data is the most common SPC error. Two simple rules cover almost everything we track:
+
+- **Percent of opportunities met** (e.g. % of episodes bolused before a drip bump) → a **P-chart**.
+- **A number per patient** (e.g. daily MME in mg/kg) → an **I-chart** (individual values).
+- Rare safety events (unplanned extubations) → counted as **days/cases between events**, which is far more sensitive than a monthly rate.
+
+### 1️⃣ Starting out: the run chart (our first-10-patient look)
+
+Ten patients is too few for real control limits, so we start with a **run chart**: just the points and a **median** line. Even here we can spot signal using simple run rules, like **6+ points in a row on one side of the median**, or a steady trend.
+
+![Run chart example](RUN_CHART_IMAGE)
+
+> *Reading it:* the early interval check after the first 10 patients is for **course-correcting fast**, not declaring victory. If the points drift the right way and trip a run rule, we're on track.
+
+### 2️⃣ Process: the P-chart (our leading indicator)
+
+Process measures change before outcomes do, so they tell us early whether the guideline is actually being *delivered* at the bedside. We set a baseline level, then watch for a **sustained shift** to a new, better level.
+
+![P-chart example](PCHART_IMAGE)
+
+> *Reading it:* **8+ points above the old baseline** is a special-cause signal, the new way of practicing has taken hold. If process measures **don't** move, then any change in outcomes probably isn't ours.
+
+### 3️⃣ Outcome: the I-chart (the headline)
+
+For exposure (our [SMART aim](#-go-live-june-2--how-well-measure-it): 20% reduction), we plot each patient's value over time. Improvement isn't one or two low patients (that's noise), it's a **sustained shift below the baseline mean**. When we see it, we **recalculate the limits** at the new level and that becomes the proof.
+
+![I-chart example](ICHART_IMAGE)
+
+> *Reading it:* a run of points holding below the old average is the durable reduction we're after. Hitting the aim = a new average **≥ 20% below baseline**, confirmed by the shift, not by eyeballing.
+
+### What it takes to read these honestly
+
+A few ground rules we hold ourselves to:
+
+- **Get a baseline first.** You can't see a 20% drop without a "before" line on every chart. We pull retrospective data and mark **Go-live (June 2)** right on the timeline.
+- **Judge by the run rules, not vibes.** A shift (points on one side), a point outside the limits, or a sustained trend, those are signal. Everything else is noise we leave alone.
+- **One definition per metric.** "Non-procedural PRN," "out of range," "weaning-eligible", all written down once so every nurse and every report counts the same thing.
+- **Annotate every change.** When we tweak the protocol, we mark it on the chart, so when the line moves we know what moved it.
+- **Review on a cadence.** A short weekly look at the charts during ramp-up beats a big quarterly review. Fast feedback is the engine.
+
+> 📊 *Charts above are illustrative mock-ups to show how to read each type, not real unit data. Live charts will be built from our EHR pulls and abstraction once we're underway.*
+---
 ## Sections
 
 - **[Meeting Notes](Meeting-Notes)**: what we've discussed, dated chronologically
