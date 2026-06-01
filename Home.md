@@ -181,9 +181,9 @@ We don't judge success by a before-and-after average. A single average can move 
 
 ### Three kinds of measures, always together
 
-Tracking only outcomes is the classic mistake: the needle moves and you can't tell why, or whether you broke something else. So we watch three families at once (these map to [what we're tracking](#-go-live-june-2--how-well-measure-it) above):
+Tracking only outcomes is the classic mistake: the needle moves and you can't tell why, or whether you broke something else. So we watch three domains at once (these map to [what we're tracking](#-go-live-june-2--how-well-measure-it) above):
 
-- **⚙️ Process — *are we doing the protocol?*** (bolus-first, starting dose, scoring on schedule, weaning when eligible). These move **first** and are your early warning system.
+- **⚙️ Process — *are we using the guidelines?*** (bolus-first, starting dose, scoring on schedule, weaning when eligible). These move **first** and are your early warning system.
 - **📈 Outcome — *is the patient better off?*** (daily MME, benzo ME, dex/clonidine exposure, IV/enteral overlap, vent days, LOS). This is the headline, but it lags.
 - **🛡️ Balancing — *did we cause harm elsewhere?*** (unplanned extubations, withdrawal/WAT-1, delirium/CAP-D, time at goal score, staff burden). These keep "less sedation" from quietly becoming "under-sedation."
 
