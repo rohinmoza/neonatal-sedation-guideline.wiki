@@ -22,22 +22,22 @@ New to this? Here's what makes the guideline different, in 30 seconds.
 
 ## 🚀 Go-live & how we'll measure it
 
-> ### 🚀 Going live **June 2**
-> First interval findings after the **first 10 patients** complete the pathway, so we can spot early signal and course-correct fast.
+> ### 🚀 Went live **June 2**
+> First interval findings from the **first 10 patients** are in: see **[First 10 Patients](First-10-Patients)** for the charts, balancing measures and the four cycle 2 targets.
 
 **🎯 SMART aim:** 20% reduction in opioid (MME), benzo (ME), and dex/clonidine exposure, plus IV/enteral overlap, within 6 months (neonates < 30 days).
 
-What we're tracking (🟣 live at go-live · 🟡 build needed):
+What we're tracking (🟣 live · 🟡 build needed):
 
 **⚙️ Process** *(are we following the guideline?)*
-- 🟣 **Starting dose:** are we starting drips at the guideline dose?
+- 🟣 **Starting dose:** are we starting drips at the guideline dose, on time? *(fentanyl ≤0.5 within 2 h, morphine 0.02 by 6 h, dex ≤0.2 within 1 h of OR return)*
 - 🟣 **Bolus-first:** are we bolusing before bumping the drip rate?
 - 🟣 **Wean adherence:** are we actively weaning patients who meet criteria?
-- 🟡 **Scoring frequency:** are we scoring pain and sedation on schedule?
+- 🟣 **Scoring frequency:** SBS and r-FLACC every 4 h, CAP-D every 12-h shift, WAT-1 every shift while weaning *(measured from the flowsheet exports since 11/2026)*
 
-**📈 Outcome** *(is it working?)* 🟣 Daily MME · 🟣 Daily benzo ME · 🟣 Dex/clonidine exposure · 🟣 IV/enteral overlap · 🟣 Vent days & CICU LOS
+**📈 Outcome** *(is it working?)* 🟣 Opioid exposure (MME/kg per infusion-day and per CICU stay) · 🟣 Benzo ME · 🟣 Dex/clonidine exposure · 🟣 IV/enteral overlap · 🟣 Time to all sedative infusions off · 🟣 Vent days & CICU LOS *(vent days: pathway patients only — the baseline exports carry no airway records)*
 
-**🛡️ Balancing** *(are we causing harm?)* 🟣 Unplanned extubations/line removals/arrests · 🟡 Withdrawal (WAT-1) · 🟡 Delirium (CAP-D) · 🟡 Time at goal FLACC/SBS · 🟡 Staff burden
+**🛡️ Balancing** *(are we causing harm?)* 🟣 Unplanned extubations/line removals/arrests *(unit event log)* · 🟣 Rescue boluses per patient-day · 🟣 Wean steps reversed within 24 h · 🟣 Withdrawal (WAT-1 >3 in patients at risk, ≥5 opioid/benzo infusion-days) · 🟣 Delirium (CAP-D ≥9) · 🟣 Time at goal FLACC/SBS · 🟡 Staff burden
 
 ---
 ## 🩺 The nursing role
@@ -101,6 +101,7 @@ For minor edits and full history, see the [Changelog](Changelog).
 
 | Date | Update | Page |
 |---|---|---|
+| 2026-11-11 | _First 10 patients: real run, P- and I-charts replace the mock-ups; new results page with balancing measures and the four cycle 2 targets; measure markers updated._ | [Home](Home), [First 10 Patients](First-10-Patients) |
 | 2026-05-27 | _Added quick-start guide, nursing role, navigation tips, and Data Highlights._ | [Home](Home) |
 
 ---
@@ -197,29 +198,35 @@ Picking the wrong chart for the data is the most common SPC error. Two simple ru
 - **A number per patient** (e.g. daily MME in mg/kg) → an **I-chart** (individual values).
 - Rare safety events (unplanned extubations) → counted as **days/cases between events**, which is far more sensitive than a monthly rate.
 
+> 📊 The charts below are **our own data**: one point per patient in surgery order (B1–B12, P1–P10; no dates), black = the 12 baseline operations (12/2025–5/2026), blue = the first 10 pathway patients, dashed line = go-live 6/2. They are rebuilt from the EHR pulls each time patients are added; the full set, with how each was made, is on **[First 10 Patients](First-10-Patients)**, and an **[interactive version](https://rohinmoza.github.io/neonatal-sedation-guideline/charts.html)** shows each point's value on hover.
+
 ### 1️⃣ Starting out: the run chart (our first-10-patient look)
 
 Ten patients is too few for real control limits, so we start with a **run chart**: just the points and a **median** line. Even here we can spot signal using simple run rules, like **6+ points in a row on one side of the median**, or a steady trend.
 
-<img width="1600" alt="chart_run" src="https://github.com/user-attachments/assets/16f12acb-51ee-4973-bab6-d307478e1d81" />
+![Run charts, first 10 patients](images/wiki_runcharts.png)
 
-> *Reading it:* the early interval check after the first 10 patients is for **course-correcting fast**, not declaring victory. If the points drift the right way and trip a run rule, we're on track.
+> *Reading it:* the early interval check after the first 10 patients is for **course-correcting fast**, not declaring victory. If the points drift the right way and trip a run rule, we're on track. **Status 11/11/2026:** 8 of 9 opioid points sit below the baseline median; the longest run on one side is **5** — one short of the rule, so not called yet. Dexmedetomidine and time-to-infusions-off show no run.
 
 ### 2️⃣ Process: the P-chart (our leading indicator)
 
 Process measures change before outcomes do, so they tell us early whether the guideline is actually being *delivered* at the bedside. We set a baseline level, then watch for a **sustained shift** to a new, better level.
 
-<img width="1600" alt="chart_pchart" src="https://github.com/user-attachments/assets/2e38974a-7323-4e0c-a957-008fbdc84b6e" />
+![P-chart: bolus before a drip increase](images/wiki_pchart_bolus_before_increase.png)
 
-> *Reading it:* **8+ points above the old baseline** is a special-cause signal, the new way of practicing has taken hold. If process measures **don't** move, then any change in outcomes probably isn't ours.
+> *Reading it:* **8+ points above the old baseline** is a special-cause signal, the new way of practicing has taken hold. If process measures **don't** move, then any change in outcomes probably isn't ours. **Status:** share of drip increases preceded by a bolus (90 min); centre = pooled baseline 71%; the red bars are each patient's own 3-sigma limits (x = no increases). Only 3 of 9 pathway patients sit above the baseline rate — **this process has not moved yet**, and it is cycle 2 target #4.
 
 ### 3️⃣ Outcome: the I-chart (the headline)
 
 For exposure (our [SMART aim](#-go-live-june-2--how-well-measure-it): 20% reduction), we plot each patient's value over time. Improvement isn't one or two low patients (that's noise), it's a **sustained shift below the baseline mean**. When we see it, we **recalculate the limits** at the new level and that becomes the proof.
 
-<img width="1600" alt="chart_ichart" src="https://github.com/user-attachments/assets/d8ec09da-1385-49e0-b54e-42bcb64dbbe8" />
+![I-chart: opioid per 24 h on a drip](images/wiki_ichart_opioid_per24h.png)
 
-> *Reading it:* a run of points holding below the old average is the durable reduction we're after. Hitting the aim = a new average **≥ 20% below baseline**, confirmed by the shift, not by eyeballing.
+> *Reading it:* a run of points holding below the old average is the durable reduction we're after. Hitting the aim = a new average **≥ 20% below baseline**, confirmed by the shift, not by eyeballing. **Status:** opioid MME/kg per 24 h of continuous infusion; centre = baseline mean 3.15, limits = mean ± 2.66 × mean moving range (0.69–5.61), dotted line = the 20% aim (2.52). After go-live 8 of 9 points are below the mean and **3 are below the lower limit** — special cause in the intended direction. The 8-point shift is not yet met, so the limits stay frozen for now.
+
+![I-chart: dexmedetomidine per 24 h](images/wiki_ichart_dex_per24h.png)
+
+> *Reading it:* dexmedetomidine mcg/kg per 24 h of infusion; centre 13.8, limits 2.1–25.5. **No signal either way.** Every operated baby arrived from the OR above 0.2 mcg/kg/h, so the ICU never had the starting dose to defend — that is cycle 2 target #3.
 
 ### What it takes to read these honestly
 
@@ -227,14 +234,14 @@ A few ground rules we hold ourselves to:
 
 - **Get a baseline first.** You can't see a 20% drop without a "before" line on every chart. We pull retrospective data and mark **Go-live (June 2)** right on the timeline.
 - **Judge by the run rules, not vibes.** A shift (points on one side), a point outside the limits, or a sustained trend, those are signal. Everything else is noise we leave alone.
-- **One definition per metric.** "Non-procedural PRN," "out of range," "weaning-eligible", all written down once so every nurse and every report counts the same thing.
+- **One definition per metric.** "Non-procedural PRN," "out of range," "weaning-eligible", all written down once so every nurse and every report counts the same thing. The definitions settled so far are in the [Decision Log](Decision-Log).
 - **Annotate every change.** When we tweak the protocol, we mark it on the chart, so when the line moves we know what moved it.
 - **Review on a cadence.** A short weekly look at the charts during ramp-up beats a big quarterly review. Fast feedback is the engine.
 
-> 📊 *Charts above are illustrative mock-ups to show how to read each type, not real unit data. Live charts will be built from our EHR pulls and abstraction once we're underway.*
 ---
 ## Sections
 
+- **[First 10 Patients](First-10-Patients)**: first interval results, balancing measures, and the four cycle 2 targets
 - **[Meeting Notes](Meeting-Notes)**: what we've discussed, dated chronologically
 - **[Evidence Library](Evidence-Library)**: references that informed the guideline
 - **[FAQ / Clinical Pearls](FAQ-Clinical-Pearls)**: bedside clarifications that don't change the guideline itself
